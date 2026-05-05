@@ -48,8 +48,8 @@ Desenvolver uma Calculadora de Médias em PHP com Bootstrap, com interface moder
 
 ## 📁 ESTRUTURA DO PROJETO
 
-*   `index.php`
-*   `README.md`
+*   `src/index.php` (Arquivo principal do sistema)
+*   `README.md` (Documentação do projeto)
 *   Estilização apenas com Bootstrap (sem necessidade de CSS externo obrigatório)
 
 ## 📌 REQUISITO EXTRA
